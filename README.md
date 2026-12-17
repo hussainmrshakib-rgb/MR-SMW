@@ -1,2 +1,1 @@
-# MR-SMW
-Yasmin ai 
+ALANA AI 
